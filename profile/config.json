@@ -1,0 +1,53 @@
+{
+  "username": "kAizen-larp",
+  "headerName": "KRITARTH",
+  "fullName": "Kritarth Jain",
+  "role": "ECE undergrad building AI companions, games & circuits",
+  "location": "Delhi, India",
+  "about": [
+    { "message": "Building an emotionally aware desktop AI companion", "when": "today" },
+    { "message": "Learning real-time speech, LLMs and neural TTS on a CPU", "when": "this week" },
+    { "message": "Shipped Ember Run, a browser platformer with CI/CD", "when": "this month" },
+    { "message": "Took on Events & Operations Lead at IEEE IIIT-Delhi", "when": "Sep 2026" },
+    { "message": "Started B.Tech in Electronics & Communication", "when": "2025" }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "siPython" },
+    { "name": "JavaScript", "icon": "siJavascript" },
+    { "name": "HTML5", "icon": "siHtml5" },
+    { "name": "Phaser", "icon": null, "glyph": "game" },
+    { "name": "NumPy", "icon": "siNumpy" },
+    { "name": "OpenCV", "icon": "siOpencv" },
+    { "name": "Gemini", "icon": "siGooglegemini" },
+    { "name": "Claude", "icon": "siClaude" },
+    { "name": "Git", "icon": "siGit" },
+    { "name": "GitHub", "icon": "siGithub" },
+    { "name": "Actions", "icon": "siGithubactions" },
+    { "name": "ONNX", "icon": "siOnnx" },
+    { "name": "Node.js", "icon": "siNodedotjs" },
+    { "name": "LTspice", "icon": null, "glyph": "circuit" },
+    { "name": "Tkinter", "icon": null, "glyph": "window" },
+    { "name": "Web Audio", "icon": null, "glyph": "wave" }
+  ],
+  "projects": [
+    {
+      "name": "desktop-ai-companion",
+      "url": "https://github.com/kAizen-larp/desktop-ai-companion",
+      "description": "An emotionally aware AI companion that listens, sees, and speaks first. Runs on a CPU-only laptop.",
+      "language": "Python",
+      "tags": ["ai", "speech", "wip"]
+    },
+    {
+      "name": "ember-run",
+      "url": "https://github.com/kAizen-larp/ember-run",
+      "description": "A 2D browser platformer built for game feel, with 31 tests on every push.",
+      "language": "JavaScript",
+      "tags": ["game", "phaser", "ci"]
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/kAizen-larp", "icon": "siGithub" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/kritarth-jain-44163637b", "icon": null, "glyph": "in" },
+    { "label": "Email", "url": "mailto:kritarthsjain@gmail.com", "icon": null, "glyph": "mail" }
+  ]
+}
