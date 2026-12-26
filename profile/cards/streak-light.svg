@@ -390,11 +390,12 @@ text{font-family:'JBM',ui-monospace,monospace}
 <rect x="898" y="127.5" width="13" height="13" rx="2.9" fill="#7FAEEC" class="p d21"/>
 <rect x="898" y="144" width="13" height="13" rx="2.9" fill="#E3EBF6" class="p d21"/>
 <rect x="898" y="160.5" width="13" height="13" rx="2.9" fill="#E3EBF6" class="p d21"/>
+<rect x="898" y="177" width="13" height="13" rx="2.9" fill="#E3EBF6" class="p d21"/>
 <rect x="848.5" y="111" width="13" height="13" rx="2.9" fill="#0F4FA8" class="p d32" stroke="#0B1530" stroke-opacity=".35" stroke-width="1"/>
 <rect x="848.5" y="127.5" width="13" height="13" rx="2.9" fill="#0F4FA8" class="p d34" stroke="#0B1530" stroke-opacity=".35" stroke-width="1"/>
 <text x="960" y="92" font-size="14" font-weight="400" fill="#5A6B85" class="f d6">Total contributions</text>
 <text x="960" y="117" font-size="22" font-weight="700" fill="#0B1530" class="f d6">49</text>
-<text x="960" y="136" font-size="12" font-weight="400" fill="#5A6B85" class="f d6">21 Dec 2025 – 25 Dec 2026</text>
+<text x="960" y="136" font-size="12" font-weight="400" fill="#5A6B85" class="f d6">21 Dec 2025 – 26 Dec 2026</text>
 <text x="960" y="156" font-size="14" font-weight="400" fill="#5A6B85" class="f d11">Current streak</text>
 <text x="960" y="181" font-size="22" font-weight="700" fill="#0B1530" class="f d11">0 days</text>
 <text x="960" y="200" font-size="12" font-weight="400" fill="#5A6B85" class="f d11">start one today</text>
